@@ -112,7 +112,7 @@ Outputs in `<out>/<sequence>/`: `*_traj.txt`, `*_imuerror.txt`, `estimator.yaml`
   in the repo.
 - Output files written into a mounted dir belong to uid 1000 (container user `lagio`).
 
-## Reviewer note (main session, 2026-12-16)
+## Reviewer note (2026-12-16)
 
 Kept as success. The upstream estimator ran unmodified on the authors' public dataset (all 5 sequences, deterministic). With SE(2) alignment, the planar APE RMSE matches paper Table II to within about 0.1 m (0.87/0.93/0.26/1.17 against 0.88/0.91/0.24/1.03 m). The grass loop-closure gap also matches (0.047 against 0.04 m).
 Caveats:
